@@ -9,3 +9,11 @@ A full-stack e-commerce web application built with:
 ---
 
 ## 📦 Project Structure
+```bash
+ecommerce/
+│── backend/
+│── frontend/
+│── docker-compose.yml
+│── .env.example
+└── README.md
+```
