@@ -1,11 +1,11 @@
 #!/bin/sh
 set -e
 
-echo "🚀 Running Prisma migrations..."
+echo "Running Prisma migrations..."
 npx prisma migrate deploy
 
-echo "🌱 Seeding database..."
+echo "Seeding database..."
 npx ts-node prisma/seed.ts
 
-echo "🟢 Starting server..."
+echo "Starting server..."
 exec node dist/index.js
