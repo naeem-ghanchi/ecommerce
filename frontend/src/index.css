@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* small helpers */
+.btn {
+  @apply inline-block px-4 py-2 rounded-md text-white bg-brand-500 hover:bg-brand-700;
+}
+.btn-ghost {
+  @apply inline-block px-4 py-2 rounded-md border border-gray-200;
+}
